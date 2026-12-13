@@ -1,25 +1,46 @@
-Technowell Web Solutions
+##Technowell Web Solutions
 
-A software company website developed using HTML and CSS as a B.Sc. Computer Science mini project.
+A static website created as a B.Sc. Computer Science mini project using HTML and CSS.
 
-About the Project
+##Project overview
 
-This website provides information about Technowell Web Solutions, including its services, technologies, projects, and contact details.
+The website presents Technowell Web Solutions, its services, technologies, projects, and company information through a simple and user-friendly design.
 
-Technologies Used
+##Technologies used
 
 - HTML5
 - CSS3
 
-Project Links
+##Website pages
+
+- Home
+- About Us
+- Services
+- Technologies
+- Projects
+- Contact Us
+
+How to view the website
+
+1. Download or clone this repository.
+2. Open the project folder.
+3. Open "index.html" in your web browser.
+
+Project links
+
+- Live Website: https://github.com/adhikkadole25/adhikkadole25
+
+- GitHub Repository: https://adhikkadole25.github.io/adhikkadole25/
+
+Academic details
+
+- Course: B.Sc. Computer Science
+- Academic Year: 2026–2027
+- Project: Technowell Web Solutions – Software
+Company Website
 
 - GitHub Repository: https://github.com/adhikkadole25/adhikkadole25
 
 - Live Website:
 https://adhikkadole25.github.io/adhikkadole25/
 
-Academic Details
-
-- Course: B.Sc. Computer Science
-- Academic Year: 2026–2027
-- Project: Technowell Web Solutions – Software Company Website
