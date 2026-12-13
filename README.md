@@ -1,17 +1,17 @@
-##Technowell Web Solutions
+Technowell Web Solutions
 
 A static website created as a B.Sc. Computer Science mini project using HTML and CSS.
 
-##Project overview
+Project overview
 
 The website presents Technowell Web Solutions, its services, technologies, projects, and company information through a simple and user-friendly design.
 
-##Technologies used
+Technologies used
 
 - HTML5
 - CSS3
 
-##Website pages
+Website pages
 
 - Home
 - About Us
