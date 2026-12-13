@@ -1,29 +1,23 @@
 Technowell Web Solutions
 
-A static website created as a B.Sc. Computer Science mini project using HTML and CSS.
+A software company website developed using HTML and CSS as a B.Sc. Computer Science mini project.
 
-Project overview
+About the Project
 
-The website presents Technowell Web Solutions, a software company, and provides information about the company, its services, and contact details through different informational pages.
+This website provides information about Technowell Web Solutions, including its services, technologies, projects, and contact details.
 
-Technologies used
+Technologies Used
 
 - HTML5
 - CSS3
 
-How to view the website
+Project Links
 
-1. Download or clone this repository.
-2. Open the project folder.
-3. Open "index.html" in a web browser.
+- GitHub Repository: 
+- Live Website: 
 
-No database or backend is required to view the static website.
+Academic Details
 
-Academic project
-
-B.Sc. Computer Science
-Academic Year: 2026–2027
-
-About
-
-Technowell Web Solutions is a software company website developed as an academic mini project. The project focuses on creating a simple, informative and user-friendly website to present company information and services.
+- Course: B.Sc. Computer Science
+- Academic Year: 2026–2027
+- Project: Technowell Web Solutions – Software Company Website
