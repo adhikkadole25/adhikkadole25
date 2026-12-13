@@ -26,12 +26,13 @@ How to view the website
 2. Open the project folder.
 3. Open "index.html" in your web browser.
 
-Project links
+Project links 
 
-- Live Website: https://github.com/adhikkadole25/adhikkadole25
+- GitHub Repository:
+https://github.com/adhikkadole25/adhikkadole25
 
-- GitHub Repository: https://adhikkadole25.github.io/adhikkadole25/
-
+- Live Website:
+https://adhikkadole25.github.io/adhikkadole25/
 Academic details
 
 - Course: B.Sc. Computer Science
