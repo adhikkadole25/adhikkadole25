@@ -33,6 +33,7 @@ https://github.com/adhikkadole25/adhikkadole25
 
 - Live Website:
 https://adhikkadole25.github.io/adhikkadole25/
+
 Academic details
 
 - Course: B.Sc. Computer Science
