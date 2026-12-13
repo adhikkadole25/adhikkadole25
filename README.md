@@ -38,9 +38,3 @@ Academic details
 - Academic Year: 2026–2027
 - Project: Technowell Web Solutions – Software
 Company Website
-
-- GitHub Repository: https://github.com/adhikkadole25/adhikkadole25
-
-- Live Website:
-https://adhikkadole25.github.io/adhikkadole25/
-
