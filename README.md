@@ -13,8 +13,9 @@ Technologies Used
 
 Project Links
 
-- GitHub Repository: 
-- Live Website: 
+- GitHub Repository: https://github.com/adhikkadole25/adhikkadole25
+
+- Live Website:
 
 Academic Details
 
