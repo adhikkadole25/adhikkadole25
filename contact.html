@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+ <meta charset="utf-8">
+ <meta content="width=device-width, initial-scale=1.0" name="viewport">
+ <meta content="Contact Us information for Technowell Web Solutions, Sangli, Maharashtra." name="description">
+ <title>Contact Us | Technowell Web Solutions</title>
+ <link href="css/style.css" rel="stylesheet">
+</head>
+<body>
+ <!-- Header: logo and menu -->
+ <header>
+  <a href="index.html"><img alt="Technowell Web Solutions" src="images/technowell-logo.png" class="logo"></a>
+  <nav>
+   <ul>
+    <li><a href="index.html">Home</a></li>
+    <li><a href="about.html">About Us</a></li>
+    <li><a href="services.html">Services</a></li>
+    <li><a href="technologies.html">Technologies</a></li>
+    <li><a href="projects.html">Projects</a></li>
+    <li><a class="active" href="contact.html">Contact Us</a></li>
+   </ul>
+  </nav>
+ </header>
+ <main>
+  <section class="page-banner">
+   <h1>Contact Us</h1>
+   <div class="breadcrumb"></div>
+  </section>
+  <section class="section">
+   <div class="two-columns">
+    <div>
+     <p class="eyebrow">Get In Touch</p>
+     <p>Tell us about your requirements, ask a question, or learn more about our services. Share a few details in the form and our team can understand how best to assist you.</p>
+     <h2>Technowell Web Solutions</h2>
+     <ul class="contact-list">
+      <li><b>Address</b>: Siddhakrupa Complex, Behind Vita Merchants Bank, Government Colony, Prabhuraj Colony, Sphurti Chowk, Sangli, Maharashtra 416416</li>
+      <li><b>Mobile</b>: +91-8806583119</li>
+      <li><b>E-mail</b>: info@technowellweb.com</li>
+     </ul>
+    </div>
+    <!-- A basic HTML form. HTML and CSS cannot send or store the data, so this form is only a front-end design. -->
+    <form action="contact.html#submitted" method="get" class="form">
+     <p>
+      <label for="f-name">Name</label>
+      <input id="f-name" name="name" placeholder="Enter your name" type="text" autocomplete="name" maxlength="120" pattern=".*\S.*" title="This field is required" required>
+     </p>
+     <p>
+      <label for="f-email">Email</label>
+      <input id="f-email" name="email" placeholder="name@example.com" type="email" autocomplete="email" maxlength="190" required>
+     </p>
+     <p>
+      <label for="f-subject">Subject</label>
+      <input id="f-subject" name="subject" placeholder="Feedback subject" type="text" maxlength="180" pattern=".*\S.*" title="This field is required" required>
+     </p>
+     <p>
+      <label for="f-message">Message</label>
+      <textarea id="f-message" name="message" placeholder="Write your feedback" rows="5" maxlength="5000" required></textarea>
+     </p>
+     <p>
+      <button class="button" type="submit">Submit</button>
+     </p>
+     <!-- Shown only when the address ends with #submitted, which happens after the form is submitted (see style.css) -->
+     <p id="submitted" class="success">Your form is submitted successfully.</p>
+    </form>
+   </div>
+  </section>
+ </main>
+ <!-- Footer -->
+ <footer>
+  <div class="columns">
+   <div class="column">
+    <img alt="Technowell logo" class="logo-image" src="images/technowell-logo.png">
+    <p>Technowell Web Solutions helps businesses in Sangli and beyond with website design, hosting, SEO, artificial intelligence, data analytics, cyber security and IT consulting.</p>
+   </div>
+   <div class="column">
+    <h3>Quick Links</h3>
+    <ul>
+     <li><a href="index.html">Home</a></li>
+     <li><a href="about.html">About Us</a></li>
+     <li><a href="services.html">Services</a></li>
+     <li><a href="technologies.html">Technologies</a></li>
+     <li><a href="projects.html">Projects</a></li>
+     <li><a href="contact.html">Contact Us</a></li>
+    </ul>
+   </div>
+   <div class="column">
+    <h3>Our Services</h3>
+    <ul>
+     <li><a href="web-design.html">Web Design</a></li>
+     <li><a href="artificial-intelligence.html">Artificial Intelligence</a></li>
+     <li><a href="data-analytics.html">Data Analytics</a></li>
+     <li><a href="cyber-security.html">Cyber Security</a></li>
+     <li><a href="it-consulting.html">IT Consulting</a></li>
+    </ul>
+   </div>
+   <div class="column">
+    <h3>Contact</h3>
+    <ul>
+     <li><strong>Address:</strong> Siddhakrupa Complex, Behind Vita Merchants Bank, Government Colony, Prabhuraj Colony, Sphurti Chowk, Sangli, Maharashtra 416416</li>
+     <li>Mobile: +91-8806583119</li>
+     <li>E-mail: info@technowellweb.com</li>
+    </ul>
+   </div>
+  </div>
+  <p style="text-align:center; margin:20px 0 0;">© 2026 Technowell Web Solutions. All rights reserved.</p>
+ </footer>
+</body>
+</html>
